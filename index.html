@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nana Akosua Akyaa Aforo-Banuah | Talent Development & L&D Leader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #12263A;
+  --blue: #1D6FA4;
+  --teal: #1A9E8F;
+  --gold: #C9952A;
+  --light: #F6F4F0;
+  --white: #FFFFFF;
+  --text: #1C1C1C;
+  --muted: #5A5A5A;
+  --border: rgba(18,38,58,0.12);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1.1rem 6%;
+  background: rgba(246,244,240,0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.15rem; font-weight: 600;
+  color: var(--navy); letter-spacing: .02em;
+}
+.nav-links { display: flex; gap: 2rem; }
+.nav-links a {
+  font-size: 0.8rem; font-weight: 500; letter-spacing: .08em;
+  text-transform: uppercase; text-decoration: none;
+  color: var(--muted); transition: color .2s;
+}
+.nav-links a:hover { color: var(--blue); }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: grid; grid-template-columns: 1fr 1fr;
+  padding: 0 6%; padding-top: 80px;
+  align-items: center; gap: 4rem;
+}
+.hero-text { padding: 4rem 0; }
+.hero-tag {
+  display: inline-block;
+  font-size: 0.72rem; font-weight: 500; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--teal);
+  border: 1px solid var(--teal); border-radius: 2px;
+  padding: 5px 12px; margin-bottom: 1.8rem;
+}
+.hero-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.6rem, 4.5vw, 4rem);
+  font-weight: 600; line-height: 1.1;
+  color: var(--navy); margin-bottom: 1.5rem;
+}
+.hero-name em { font-style: italic; color: var(--blue); }
+.hero-desc {
+  font-size: 1rem; font-weight: 300; color: var(--muted);
+  max-width: 480px; margin-bottom: 2.5rem; line-height: 1.8;
+}
+.hero-creds {
+  display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 2.5rem;
+}
+.cred {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: .06em;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 2px; padding: 5px 10px; color: var(--navy);
+}
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--navy); color: var(--white);
+  padding: .85rem 2rem; font-size: .85rem; font-weight: 500;
+  letter-spacing: .06em; text-decoration: none; border-radius: 2px;
+  transition: background .2s;
+}
+.btn-primary:hover { background: var(--blue); }
+.btn-secondary {
+  border: 1px solid var(--navy); color: var(--navy);
+  padding: .85rem 2rem; font-size: .85rem; font-weight: 500;
+  letter-spacing: .06em; text-decoration: none; border-radius: 2px;
+  transition: all .2s;
+}
+.btn-secondary:hover { background: var(--navy); color: var(--white); }
+
+.hero-visual {
+  display: flex; flex-direction: column; gap: 1rem;
+  padding: 4rem 0;
+}
+.metric-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 4px; padding: 1.5rem 1.75rem;
+  display: flex; align-items: center; gap: 1.25rem;
+  animation: fadeUp .6s ease both;
+}
+.metric-card:nth-child(2) { animation-delay: .1s; margin-left: 2rem; }
+.metric-card:nth-child(3) { animation-delay: .2s; }
+.metric-card:nth-child(4) { animation-delay: .3s; margin-left: 2rem; }
+.metric-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem; font-weight: 600; color: var(--navy);
+  line-height: 1; min-width: 80px;
+}
+.metric-num span { font-size: 1.2rem; color: var(--teal); }
+.metric-label { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* SECTIONS */
+section { padding: 6rem 6%; }
+.section-tag {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--teal); margin-bottom: .75rem;
+}
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3vw, 2.8rem); font-weight: 600;
+  color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+}
+.section-sub {
+  font-size: 1rem; font-weight: 300; color: var(--muted);
+  max-width: 600px; line-height: 1.8; margin-bottom: 3.5rem;
+}
+
+/* PILLARS */
+.pillars-section { background: var(--navy); }
+.pillars-section .section-tag { color: var(--gold); }
+.pillars-section .section-title { color: var(--white); }
+.pillars-section .section-sub { color: rgba(255,255,255,.6); }
+.pillars-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5px; background: rgba(255,255,255,.08); }
+.pillar {
+  background: var(--navy); padding: 2.5rem;
+  transition: background .25s;
+}
+.pillar:hover { background: #1a3a55; }
+.pillar-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem; font-weight: 400; color: var(--gold);
+  opacity: .4; line-height: 1; margin-bottom: 1rem;
+}
+.pillar-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem; font-weight: 600; color: var(--white);
+  margin-bottom: .75rem; line-height: 1.3;
+}
+.pillar-desc { font-size: .88rem; color: rgba(255,255,255,.55); line-height: 1.75; }
+
+/* AI FRAMEWORK */
+.framework-section { background: var(--white); }
+.traffic-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; margin-bottom: 2.5rem; }
+.traffic-card { border-radius: 4px; overflow: hidden; }
+.traffic-header {
+  display: flex; align-items: center; gap: .75rem;
+  padding: 1.25rem 1.5rem;
+}
+.traffic-dot { width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0; }
+.traffic-header-title { font-size: .8rem; font-weight: 500; letter-spacing: .06em; }
+.traffic-body { padding: 1.25rem 1.5rem; }
+.traffic-rule { font-size: .75rem; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .75rem; }
+.traffic-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tag { font-size: .72rem; padding: 3px 8px; border-radius: 2px; }
+
+.red-card .traffic-header { background: #fff0f0; }
+.red-card .traffic-dot { background: #E24B4A; }
+.red-card .traffic-header-title { color: #7F1D1D; }
+.red-card .traffic-body { background: #fff8f8; border: 1px solid #fecaca; border-top: none; }
+.red-card .traffic-rule { color: #991B1B; }
+.red-card .tag { background: #FEE2E2; color: #7F1D1D; }
+
+.amber-card .traffic-header { background: #fffbeb; }
+.amber-card .traffic-dot { background: #EF9F27; }
+.amber-card .traffic-header-title { color: #78350F; }
+.amber-card .traffic-body { background: #fefdf7; border: 1px solid #fde68a; border-top: none; }
+.amber-card .traffic-rule { color: #92400E; }
+.amber-card .tag { background: #FEF3C7; color: #78350F; }
+
+.green-card .traffic-header { background: #f0fdf4; }
+.green-card .traffic-dot { background: #639922; }
+.green-card .traffic-header-title { color: #14532D; }
+.green-card .traffic-body { background: #f8fef9; border: 1px solid #bbf7d0; border-top: none; }
+.green-card .traffic-rule { color: #166534; }
+.green-card .tag { background: #DCFCE7; color: #14532D; }
+
+.framework-footer {
+  background: var(--light); border: 1px solid var(--border);
+  border-radius: 4px; padding: 1.5rem 2rem;
+  display: flex; align-items: flex-start; gap: 1.5rem;
+}
+.framework-footer-icon {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--navy); display: flex; align-items: center;
+  justify-content: center; flex-shrink: 0; margin-top: 2px;
+}
+.framework-footer-icon svg { width: 16px; height: 16px; }
+.framework-footer-title { font-size: .85rem; font-weight: 500; color: var(--navy); margin-bottom: .35rem; }
+.framework-footer-desc { font-size: .82rem; color: var(--muted); line-height: 1.7; }
+
+/* EXPERIENCE */
+.experience-section { background: var(--light); }
+.exp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.exp-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 4px; padding: 2rem;
+  transition: border-color .2s;
+}
+.exp-card:hover { border-color: var(--blue); }
+.exp-org { font-size: .72rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: .5rem; }
+.exp-role { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 600; color: var(--navy); margin-bottom: .35rem; }
+.exp-dates { font-size: .78rem; color: var(--muted); margin-bottom: 1rem; }
+.exp-desc { font-size: .85rem; color: var(--muted); line-height: 1.75; margin-bottom: 1.25rem; }
+.exp-metrics { display: flex; flex-wrap: wrap; gap: .5rem; }
+.exp-metric {
+  font-size: .72rem; font-weight: 500;
+  background: var(--light); border: 1px solid var(--border);
+  border-radius: 2px; padding: 4px 10px; color: var(--navy);
+}
+
+/* EDUCATION & CERTS */
+.edu-section { background: var(--white); }
+.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.edu-list { display: flex; flex-direction: column; gap: 1.5rem; }
+.edu-item { border-left: 2px solid var(--gold); padding-left: 1.25rem; }
+.edu-degree { font-size: .95rem; font-weight: 500; color: var(--navy); margin-bottom: .2rem; }
+.edu-inst { font-size: .82rem; color: var(--muted); margin-bottom: .2rem; }
+.edu-spec { font-size: .78rem; color: var(--teal); }
+.cert-list { display: flex; flex-direction: column; gap: .85rem; }
+.cert-item {
+  display: flex; align-items: flex-start; gap: .75rem;
+  padding: .75rem 1rem;
+  background: var(--light); border-radius: 4px;
+}
+.cert-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal); margin-top: .45rem; flex-shrink: 0; }
+.cert-name { font-size: .82rem; font-weight: 500; color: var(--navy); line-height: 1.4; }
+.cert-issuer { font-size: .75rem; color: var(--muted); }
+
+/* CONTACT */
+.contact-section {
+  background: var(--navy); text-align: center;
+}
+.contact-section .section-tag { color: var(--gold); }
+.contact-section .section-title { color: var(--white); margin-bottom: 1rem; }
+.contact-section .section-sub { color: rgba(255,255,255,.55); margin: 0 auto 2.5rem; }
+.contact-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+.contact-link {
+  color: var(--white); text-decoration: none;
+  font-size: .85rem; font-weight: 500; letter-spacing: .06em;
+  border-bottom: 1px solid rgba(255,255,255,.3); padding-bottom: 3px;
+  transition: border-color .2s;
+}
+.contact-link:hover { border-color: var(--gold); color: var(--gold); }
+
+footer {
+  background: #0b1c2e; padding: 1.5rem 6%;
+  display: flex; justify-content: space-between; align-items: center;
+}
+footer p { font-size: .75rem; color: rgba(255,255,255,.3); }
+
+@media (max-width: 768px) {
+  .hero { grid-template-columns: 1fr; padding-top: 100px; }
+  .hero-visual { display: none; }
+  .pillars-grid, .traffic-grid, .exp-grid, .edu-grid { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Nana Akosua Akyaa</div>
+  <div class="nav-links">
+    <a href="#framework">AI Framework</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-tag">Talent Development &amp; L&amp;D Leader</div>
+    <h1 class="hero-name">Building <em>human-centred</em> talent systems at scale.</h1>
+    <p class="hero-desc">17 years developing people across humanitarian, financial services, and international development sectors. Grounded in psychology. Driven by evidence. Built for global, remote-first organisations.</p>
+    <div class="hero-creds">
+      <span class="cred">MBA — Human Resource Development</span>
+      <span class="cred">BSc Psychology &amp; Sociology</span>
+      <span class="cred">CDOL · COLF</span>
+      <span class="cred">AI Learning Design (2025)</span>
+      <span class="cred">Cognota Certified</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Get in touch</a>
+      <a href="#experience" class="btn-secondary">View experience</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="metric-card">
+      <div class="metric-num">17<span>+</span></div>
+      <div class="metric-label">Years of international<br>L&amp;D leadership</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-num">1,300<span>+</span></div>
+      <div class="metric-label">Staff across 6 global<br>regions &amp; 5 organisations</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-num">30<span>%</span></div>
+      <div class="metric-label">Revenue increase driven<br>by talent development</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-num">51</div>
+      <div class="metric-label">Countries reached across<br>L&amp;D and development work</div>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="pillars-section" id="methodology">
+  <div class="section-tag">Strategic approach</div>
+  <h2 class="section-title">Three pillars of transformation</h2>
+  <p class="section-sub">The frameworks that guide how I approach talent development, AI integration, and people-centred organisational change.</p>
+  <div class="pillars-grid">
+    <div class="pillar">
+      <div class="pillar-num">01</div>
+      <div class="pillar-title">Revenue-Driven L&amp;D</div>
+      <p class="pillar-desc">Moving beyond completion rates to commercial ROI. Aligning talent needs analysis directly with organisational performance metrics — transforming L&amp;D from a cost centre to a measurable driver of business outcomes.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">02</div>
+      <div class="pillar-title">People-Centred AI Ethics</div>
+      <p class="pillar-desc">Governing AI integration from the human side — not the systems side. Building frameworks that define where human authority must remain absolute, and making the ethical and environmental cost of AI use visible and measurable.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">03</div>
+      <div class="pillar-title">Behavioural Science &amp; OD</div>
+      <p class="pillar-desc">Grounded in psychology — BSc Psychology, MBA HRD, and counselling practice. Designing development experiences that work with how people are actually wired, and building the psychological safety that makes distributed teams perform.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AI FRAMEWORK -->
+<section class="framework-section" id="framework">
+  <div class="section-tag">Signature work — 2025</div>
+  <h2 class="section-title">People &amp; Culture AI Ethics Framework</h2>
+  <p class="section-sub">Designed and led the organisation-wide adoption of Tearfund's AI governance framework — addressing the dimension most AI programmes ignore: the human one. Now adopted internationally across Tearfund's global operations.</p>
+
+  <div class="traffic-grid">
+    <div class="traffic-card red-card">
+      <div class="traffic-header">
+        <div class="traffic-dot"></div>
+        <div class="traffic-header-title">Red — Human authority always required</div>
+      </div>
+      <div class="traffic-body">
+        <div class="traffic-rule">AI must never make the final decision</div>
+        <div class="traffic-tags">
+          <span class="tag">Performance decisions</span>
+          <span class="tag">Disciplinary outcomes</span>
+          <span class="tag">Pastoral &amp; spiritual care</span>
+          <span class="tag">Safeguarding</span>
+          <span class="tag">Redundancy</span>
+          <span class="tag">Mental health support</span>
+        </div>
+      </div>
+    </div>
+    <div class="traffic-card amber-card">
+      <div class="traffic-header">
+        <div class="traffic-dot"></div>
+        <div class="traffic-header-title">Amber — Human oversight required</div>
+      </div>
+      <div class="traffic-body">
+        <div class="traffic-rule">AI assists — humans review and approve</div>
+        <div class="traffic-tags">
+          <span class="tag">External communications</span>
+          <span class="tag">Donor reports</span>
+          <span class="tag">Policy drafting</span>
+          <span class="tag">Recruitment screening</span>
+          <span class="tag">Training content</span>
+          <span class="tag">Cross-cultural messaging</span>
+        </div>
+      </div>
+    </div>
+    <div class="traffic-card green-card">
+      <div class="traffic-header">
+        <div class="traffic-dot"></div>
+        <div class="traffic-header-title">Green — AI can lead routine tasks</div>
+      </div>
+      <div class="traffic-body">
+        <div class="traffic-rule">AI-led with standard quality checks</div>
+        <div class="traffic-tags">
+          <span class="tag">Meeting summaries</span>
+          <span class="tag">Internal admin</span>
+          <span class="tag">Data analysis</span>
+          <span class="tag">Research synthesis</span>
+          <span class="tag">Translation support</span>
+          <span class="tag">Template generation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="framework-footer">
+    <div class="framework-footer-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    </div>
+    <div>
+      <div class="framework-footer-title">AI Footprint Measurement</div>
+      <div class="framework-footer-desc">The framework also introduced an AI footprint metric — tracking the environmental cost of AI token usage (CO2e) and integrating it into Tearfund's sustainability reporting. For a faith-based humanitarian organisation committed to environmental stewardship, making that cost visible and measurable was essential. This is the piece most AI governance frameworks do not address.</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience-section" id="experience">
+  <div class="section-tag">Career history</div>
+  <h2 class="section-title">Professional experience</h2>
+  <p class="section-sub">17 years across humanitarian, financial services, international development, and faith-based sectors — always building, always measuring, always remote-ready.</p>
+  <div class="exp-grid">
+    <div class="exp-card">
+      <div class="exp-org">Tearfund UK</div>
+      <div class="exp-role">Talent Development &amp; L&amp;D Manager</div>
+      <div class="exp-dates">June 2022 – Present</div>
+      <p class="exp-desc">Strategic leadership of talent development for 1,300+ staff across 6 global regions and 5 Operating Companies. Built AI learning ecosystem, designed People &amp; Culture AI Ethics Framework, and grew L&amp;D revenue partnerships from 1 to 5 organisations.</p>
+      <div class="exp-metrics">
+        <span class="exp-metric">1,300+ staff</span>
+        <span class="exp-metric">6 global regions</span>
+        <span class="exp-metric">£30k+ revenue</span>
+        <span class="exp-metric">40% efficiency gain</span>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-org">Dalex Finance &amp; Leasing</div>
+      <div class="exp-role">Training Consultant &amp; Talent Manager</div>
+      <div class="exp-dates">Jan 2020 – May 2022</div>
+      <p class="exp-desc">Organisation-wide talent development strategy for 500+ staff in high-growth financial services. Transformed L&amp;D from compliance to revenue driver through structured KPIs, talent calibration, and behaviour-change-focused programme design.</p>
+      <div class="exp-metrics">
+        <span class="exp-metric">500+ staff</span>
+        <span class="exp-metric">30% revenue growth</span>
+        <span class="exp-metric">40% wait time reduction</span>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-org">Sightsavers International</div>
+      <div class="exp-role">HR &amp; Administration Lead</div>
+      <div class="exp-dates">June 2021 – May 2022</div>
+      <p class="exp-desc">Strategic HR and talent management leadership for West Africa operations — workforce planning, OD, succession pipeline, and compliance across a multi-country structure.</p>
+      <div class="exp-metrics">
+        <span class="exp-metric">West Africa operations</span>
+        <span class="exp-metric">Multi-country HR</span>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-org">Lifa Communications</div>
+      <div class="exp-role">Associate Director</div>
+      <div class="exp-dates">Jan 2015 – June 2021</div>
+      <p class="exp-desc">Built HR and talent development infrastructure from scratch across Ghana and South Africa. Designed leadership programmes, managed succession planning, and drove $50,000 revenue through strategic partnerships and new market entry.</p>
+      <div class="exp-metrics">
+        <span class="exp-metric">Built from zero</span>
+        <span class="exp-metric">$50k revenue</span>
+        <span class="exp-metric">85% client satisfaction</span>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-org">Compassion International Ghana</div>
+      <div class="exp-role">Head of Administration</div>
+      <div class="exp-dates">Jan 2013 – March 2020</div>
+      <p class="exp-desc">Senior management coordination across 6 regional operations. Advisory Board secretary, procurement committee member, and data synthesis lead for CEO and global headquarters.</p>
+      <div class="exp-metrics">
+        <span class="exp-metric">6 regions</span>
+        <span class="exp-metric">Advisory Board</span>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-org">Association of African Universities</div>
+      <div class="exp-role">Project Officer</div>
+      <div class="exp-dates">July 2009 – Jan 2012</div>
+      <p class="exp-desc">Led AU database project covering 51 African countries and 950 higher education institutions. Managed $100,000 grant budget and international conference delivery across West Africa.</p>
+      <div class="exp-metrics">
+        <span class="exp-metric">51 countries</span>
+        <span class="exp-metric">$100k budget</span>
+        <span class="exp-metric">950 institutions</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & CERTS -->
+<section class="edu-section" id="education">
+  <div class="section-tag">Credentials</div>
+  <h2 class="section-title">Education &amp; certifications</h2>
+  <p class="section-sub">Academic grounding in behavioural science and human resource development, combined with current professional certifications in AI, learning design, and digital experience.</p>
+  <div class="edu-grid">
+    <div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);margin-bottom:1.5rem;font-weight:600;">Academic qualifications</h3>
+      <div class="edu-list">
+        <div class="edu-item">
+          <div class="edu-degree">MBA — Human Resource Development</div>
+          <div class="edu-inst">University of Ghana  ·  2011–2013</div>
+          <div class="edu-spec">International HR  ·  Management Information Systems  ·  Business Finance</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">BSc — Psychology with Sociology</div>
+          <div class="edu-inst">University of Ghana  ·  2005–2009</div>
+          <div class="edu-spec">Behavioural Science  ·  Industrial Psychology  ·  Occupational Therapy</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-degree">Certificate in Counselling</div>
+          <div class="edu-inst">Adult Education, University of Ghana  ·  2012</div>
+          <div class="edu-spec">Trauma-informed practice  ·  CBT  ·  Family systems</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);margin-bottom:1.5rem;font-weight:600;">Professional certifications</h3>
+      <div class="cert-list">
+        <div class="cert-item">
+          <div class="cert-dot"></div>
+          <div>
+            <div class="cert-name">Certificate in Learning Design with AI</div>
+            <div class="cert-issuer">University of Canterbury, New Zealand  ·  2025</div>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-dot"></div>
+          <div>
+            <div class="cert-name">Certificate in Reinventing Learning Operations</div>
+            <div class="cert-issuer">Cognota Inc. — ATD pre-approved (7 CPTD/APTD points)  ·  2024</div>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-dot"></div>
+          <div>
+            <div class="cert-name">Microsoft UX Design Professional Certificate</div>
+            <div class="cert-issuer">Microsoft  ·  2024</div>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-dot"></div>
+          <div>
+            <div class="cert-name">Certificate in Designing Online Learning (CDOL)</div>
+            <div class="cert-issuer">Learning and Performance Institute UK</div>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-dot"></div>
+          <div>
+            <div class="cert-name">Certified Online Learning Facilitator (COLF)</div>
+            <div class="cert-issuer">Learning and Performance Institute UK</div>
+          </div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-dot"></div>
+          <div>
+            <div class="cert-name">Certificate in PR in Digital Media</div>
+            <div class="cert-issuer">University of Singapore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="section-tag">Get in touch</div>
+  <h2 class="section-title">Open to the right conversation.</h2>
+  <p class="section-sub">Based in Accra, Ghana (UTC+0). Available for remote roles, consulting engagements, and speaking opportunities globally.</p>
+  <div class="contact-links">
+    <a href="mailto:nanaakosuaakyaaa@gmail.com" class="contact-link">nanaakosuaakyaaa@gmail.com</a>
+    <a href="tel:+233207325331" class="contact-link">+233 207 325 331</a>
+    <a href="https://www.linkedin.com/in/nana-akosua-akyaa-agyeman-87005358/" target="_blank" class="contact-link">LinkedIn profile</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Nana Akosua Akyaa Aforo-Banuah</p>
+  <p>Accra, Ghana  ·  UTC+0  ·  Available remotely</p>
+</footer>
+
+</body>
+</html>
